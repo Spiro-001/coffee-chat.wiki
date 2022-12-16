@@ -1,0 +1,10 @@
+* `/`
+  * `App`
+* `/login`
+  * `Login`
+* `/uas/login`
+  * `UASLogin`
+* `/signup`
+  * `Signup`
+* `/feed`
+  * `MainFeed`
